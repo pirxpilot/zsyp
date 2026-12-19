@@ -33,7 +33,7 @@
     "error-stack-parser": "^2.1.4",
     "lru-cache": "~11",
     "mniam": "~5",
-    "source-map": "^0.7.4",
+    "source-map": "^0.8.0",
     "useragent-ng": "^2.4.5"
   },
   "devDependencies": {
