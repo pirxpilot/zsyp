@@ -2,23 +2,30 @@
   "name": "zsyp",
   "version": "2.0.1",
   "description": "CSP violation reports logger.",
-  "author": {
-    "name": "Damian Krzeminski",
-    "email": "pirxpilot@furkot.com",
-    "url": "https://pirxpilot.me"
-  },
-  "type": "module",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/pirxpilot/zsyp.git"
-  },
-  "license": "MIT",
   "keywords": [
     "zsyp",
     "csp",
     "reports",
     "logger"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pirxpilot/zsyp.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Damian Krzeminski",
+    "email": "pirxpilot@furkot.com",
+    "url": "https://pirxpilot.me"
+  },
+  "type": "module",
+  "files": [
+    "index.js",
+    "lib"
+  ],
+  "scripts": {
+    "test": "make check"
+  },
   "dependencies": {
     "@pirxpilot/connect": "~5",
     "bson": "~7",
@@ -26,18 +33,11 @@
     "error-stack-parser": "^2.1.4",
     "lru-cache": "~11",
     "mniam": "~5",
-    "source-map": "^0.7.4",
+    "source-map": "^0.8.0",
     "useragent-ng": "^2.4.5"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.3.11",
+    "@biomejs/biome": "2.6.11",
     "supertest-fetch": "~2"
-  },
-  "scripts": {
-    "test": "make check"
-  },
-  "files": [
-    "index.js",
-    "lib"
-  ]
+  }
 }
