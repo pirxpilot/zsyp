@@ -1,4 +1,12 @@
 
+2.0.2 / 2026-12-19
+==================
+
+ * soft dependecy update
+ * upgrade `source-map` to 0.8.0
+ * upgrade `biome` to 2.6.11
+ * allow `useragent-ng` post install run
+
 2.0.1 / 2026-01-06
 ==================
 
